@@ -1,0 +1,27 @@
+{
+  "news": [
+    {
+      "published": false,
+      "date": "2027-01-01",
+      "title": "Skriv nyhetens overskrift her",
+      "text": "Skriv en kort nyhetstekst her."
+    }
+  ],
+  "projects": [
+    {
+      "published": false,
+      "title": "Prosjektnavn",
+      "text": "Beskriv prosjektets mål, land og status. Bruk bare bekreftede opplysninger.",
+      "image": "bilder/prosjekt1.jpg",
+      "alt": "Beskrivelse av prosjektbildet"
+    }
+  ],
+  "photos": [
+    {
+      "published": false,
+      "image": "bilder/bilde1.jpg",
+      "alt": "Beskriv hva bildet viser",
+      "caption": "Kort bildetekst og sted, hvis relevant."
+    }
+  ]
+}
