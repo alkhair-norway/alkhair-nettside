@@ -1,11 +1,12 @@
 {
   "news": [
     {
-      "published": false,
+       "published": true,
       "date": "2027-01-01",
-      "title": "Skriv nyhetens overskrift her",
-      "text": "Skriv en kort nyhetstekst her."
-    }
+      "title": "Ramadan – tid for nestekjærlighet",
+      "text": "Ramadan er en tid for nestekjærlighet, omsorg og fellesskap. Alkhair Relief Norway ønsker å hjelpe fattige og foreldreløse barn med Ramadan-matpakker, vinterklær og felles iftar på barnehjemmet. Ramadan-matpakker: kr 350. Vinterklær: kr 300. Felles iftar: kr 500. Hvert bidrag gjør en forskjell! Støtt vårt arbeid via Vipps #73170. Tusen takk til alle som støtter oss!",
+    "image": "hjelp.jpg",
+        "alt": "Ramadan-plakat fra Alkhair Relief Norway med informasjon om hjelpeprosjekter og Vipps."
   ],
   "projects": [
     {
