@@ -3,29 +3,37 @@
     {
       "published": false,
       "date": "2027-01-01",
-      "title": "Gi barn i Pakistan håp om en bedre fremtid",
-      "text": "Alle barn fortjener trygghet, omsorg og muligheten til å gå på skole.
-
-Gjennom Alkhairs barnehjem i Pakistan arbeider vi for å gi foreldreløse og vanskeligstilte barn et trygt sted å bo, mat, omsorg og utdanning.
-
-Med støtte fra våre givere ønsker vi å gi barna gode oppvekstvilkår og et solid grunnlag for fremtiden"
+      "title": "Skriv nyhetens overskrift her",
+      "text": "Skriv en kort nyhetstekst her."
     }
   ],
   "projects": [
     {
-      "published": false,
-      "title": "Prosjektnavn",
-      "text": "Beskriv prosjektets mål, land og status. Bruk bare bekreftede opplysninger.",
-      "image": "bilder/prosjekt1.jpg",
-      "alt": "Beskrivelse av prosjektbildet"
+      "published": true,
+      "title": "Barnehjem i Pakistan – trygghet, omsorg og utdanning",
+      "text": "Alkhair arbeider for å gi foreldreløse og vanskeligstilte barn et trygt hjem, mat, omsorg og utdanning. Omtrent 100 barn oppholder seg ved barnehjemmet.",
+      "image": "bilder/barnehjem_bygning.jpg",
+      "alt": "Bygningen og uteområdet ved barnehjemmet i Pakistan."
     }
   ],
   "photos": [
     {
+      "published": true,
+      "image": "bilder/barnehjem_bygning.jpg",
+      "alt": "Bygning og grønt uteområde ved barnehjemmet",
+      "caption": "Barnehjemmets bygning og uteområde i Pakistan."
+    },
+    {
       "published": false,
-      "image": "bilder/bilde1.jpg",
-      "alt": "Beskriv hva bildet viser",
-      "caption": "Kort bildetekst og sted, hvis relevant."
+      "image": "bilder/gruppe.jpg",
+      "alt": "Gruppe i en innendørs hall",
+      "caption": "Bilde fra barnehjemmet. Publiseres først etter kontroll av samtykke."
+    },
+    {
+      "published": false,
+      "image": "bilder/maltid.jpg",
+      "alt": "Felles måltid utendørs",
+      "caption": "Måltid ved barnehjemmet. Publiseres først etter kontroll av samtykke."
     }
   ]
 }
