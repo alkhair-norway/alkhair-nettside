@@ -24,13 +24,13 @@
       "caption": "Barnehjemmets bygning og uteområde i Pakistan."
     },
     {
-      "published": false,
+      "published": true,
       "image": "bilder/gruppe.jpg",
       "alt": "Gruppe i en innendørs hall",
       "caption": "Bilde fra barnehjemmet. Publiseres først etter kontroll av samtykke."
     },
     {
-      "published": false,
+      "published": true,
       "image": "bilder/maltid.jpg",
       "alt": "Felles måltid utendørs",
       "caption": "Måltid ved barnehjemmet. Publiseres først etter kontroll av samtykke."
