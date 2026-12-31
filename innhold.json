@@ -12,26 +12,26 @@
       "published": true,
       "title": "Barnehjem i Pakistan – trygghet, omsorg og utdanning",
       "text": "Alkhair arbeider for å gi foreldreløse og vanskeligstilte barn et trygt hjem, mat, omsorg og utdanning. Omtrent 100 barn oppholder seg ved barnehjemmet.",
-      "image": "bilder/barnehjem_bygning.jpg",
+      "image": "barnehjem_bygning.jpg",
       "alt": "Bygningen og uteområdet ved barnehjemmet i Pakistan."
     }
   ],
   "photos": [
     {
       "published": true,
-      "image": "bilder/barnehjem_bygning.jpg",
+     
       "alt": "Bygning og grønt uteområde ved barnehjemmet",
       "caption": "Barnehjemmets bygning og uteområde i Pakistan."
     },
     {
       "published": true,
-      "image": "bilder/gruppe.jpg",
+      "image": "gruppe.jpg",
       "alt": "Gruppe i en innendørs hall",
       "caption": "Bilde fra barnehjemmet. Publiseres først etter kontroll av samtykke."
     },
     {
       "published": true,
-      "image": "bilder/maltid.jpg",
+      "image": "maltid.jpg",
       "alt": "Felles måltid utendørs",
       "caption": "Måltid ved barnehjemmet. Publiseres først etter kontroll av samtykke."
     }
