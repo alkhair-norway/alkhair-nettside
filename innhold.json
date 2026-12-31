@@ -19,7 +19,8 @@
   "photos": [
     {
       "published": true,
-     
+      "image": "barnehjem_bygning.jpg",
+  
       "alt": "Bygning og grønt uteområde ved barnehjemmet",
       "caption": "Barnehjemmets bygning og uteområde i Pakistan."
     },
@@ -27,13 +28,13 @@
       "published": true,
       "image": "gruppe.jpg",
       "alt": "Gruppe i en innendørs hall",
-      "caption": "Bilde fra barnehjemmet. Publiseres først etter kontroll av samtykke."
+      "caption": "Fra Alkhairs barnehjem i Pakistan"
     },
     {
       "published": true,
       "image": "maltid.jpg",
       "alt": "Felles måltid utendørs",
-      "caption": "Måltid ved barnehjemmet. Publiseres først etter kontroll av samtykke."
+      "caption": "Felles måltid ved Alkhairs barnehjem i Pakistan."
     }
   ]
 }
