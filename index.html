@@ -6,7 +6,7 @@ let published={news:[],projects:[],photos:[]};
 function safeText(x){return typeof x==='string'?x:''}
 function addEntry(parent,item,kind){
  const article=document.createElement('article');article.className='card';
- if(kind==='photos'||(item.image&&kind==='projects')){const img=document.createElement('img');img.src=safeText(item.image);img.alt=safeText(item.alt)||safeText(item.title);img.loading='lazy';article.append(img)}
+ if(item.image){const img=document.createElement('img');img.src=safeText(item.image);img.alt=safeText(item.alt)||safeText(item.title);img.loading='lazy';if(kind==='news'){img.style.aspectRatio='auto';img.style.objectFit='contain';const a=document.createElement('a');a.href=img.src;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Åpne plakaten i full størrelse');a.append(img);article.append(a)}else{article.append(img)}}
  if(item.date){const time=document.createElement('time');time.textContent=safeText(item.date);article.append(time)}
  if(item.title){const title=document.createElement('h3');title.textContent=safeText(item.title);article.append(title)}
  if(item.text||item.caption){const para=document.createElement('p');para.textContent=safeText(item.text||item.caption);article.append(para)}
